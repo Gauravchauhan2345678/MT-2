@@ -1,0 +1,48 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background: #eaf2f8;
+    text-align: center;
+}
+
+header {
+    background: #123456;
+    color: white;
+    padding: 20px;
+}
+
+nav {
+    background: #234f78;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+section {
+    background: white;
+    margin: 20px;
+    padding: 25px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 2px 2px 8px gray;
+}
+
+footer {
+    background: #123456;
+    color: white;
+    padding: 15px;
+}
